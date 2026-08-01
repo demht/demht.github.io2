@@ -1,0 +1,2 @@
+aiogram==3.30.0
+yt-dlp[default,curl-cffi] @ https://github.com/yt-dlp/yt-dlp/archive/master.tar.gz
